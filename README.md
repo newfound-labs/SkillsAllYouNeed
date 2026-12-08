@@ -2,11 +2,11 @@
 
 > The open registry of AI skills — ready-to-use capability definitions for Claude, Claude Code, ChatGPT, Codex, OpenCode, Cursor, Gemini, Perplexity, Microsoft 365 Copilot, GitHub Copilot, Antigravity, Kiro, and Pi.
 
-[![Live site](https://img.shields.io/badge/live%20site-kishormorol.github.io%2FSkillsAllYouNeed-C7401E?style=flat-square)](https://kishormorol.github.io/SkillsAllYouNeed/)
-[![Skills](https://img.shields.io/badge/skills-229-15130E?style=flat-square)](https://kishormorol.github.io/SkillsAllYouNeed/)
-[![Ecosystems](https://img.shields.io/badge/ecosystems-13-1B5296?style=flat-square)](https://kishormorol.github.io/SkillsAllYouNeed/)
+[![Live site](https://img.shields.io/badge/live%20site-frontsteplabs.github.io%2FSkillsAllYouNeed-C7401E?style=flat-square)](https://frontsteplabs.github.io/SkillsAllYouNeed/)
+[![Skills](https://img.shields.io/badge/skills-229-15130E?style=flat-square)](https://frontsteplabs.github.io/SkillsAllYouNeed/)
+[![Ecosystems](https://img.shields.io/badge/ecosystems-13-1B5296?style=flat-square)](https://frontsteplabs.github.io/SkillsAllYouNeed/)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-4527A0?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
-[![API](https://img.shields.io/badge/API-skills.json-1A7A44?style=flat-square)](https://kishormorol.github.io/SkillsAllYouNeed/skills.json)
+[![API](https://img.shields.io/badge/API-skills.json-1A7A44?style=flat-square)](https://frontsteplabs.github.io/SkillsAllYouNeed/skills.json)
 [![HF Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20dataset-llm--skills--registry-FFD21E?style=flat-square)](https://huggingface.co/datasets/kishormorol/llm-skills-registry)
 [![HF Space](https://img.shields.io/badge/%F0%9F%A4%97%20Space-live%20demo-FFD21E?style=flat-square)](https://huggingface.co/spaces/kishormorol/SkillsAllYouNeed)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22798630-1682D4?style=flat-square)](https://doi.org/10.5281/zenodo.22798630)
@@ -21,7 +21,7 @@
 
 If you've ever asked *"Can Claude do X?"* or *"How do I trigger ChatGPT's deep research?"* — this is the answer page.
 
-**→ [Open the live registry](https://kishormorol.github.io/SkillsAllYouNeed/)**
+**→ [Open the live registry](https://frontsteplabs.github.io/SkillsAllYouNeed/)**
 
 ---
 
@@ -79,7 +79,7 @@ If you've ever asked *"Can Claude do X?"* or *"How do I trigger ChatGPT's deep r
 - Saved filter shows only your bookmarked skills
 - Web Share API integration — native share sheet on mobile
 - **Export JSON ↓** — downloads currently visible skills as a structured JSON file
-- **[skills.json API](https://kishormorol.github.io/SkillsAllYouNeed/skills.json)** — machine-readable corpus of all 229 skills (CC BY 4.0)
+- **[skills.json API](https://frontsteplabs.github.io/SkillsAllYouNeed/skills.json)** — machine-readable corpus of all 229 skills (CC BY 4.0)
 
 ### Audit SKILL.md (Web + CLI + Agent Skill)
 - **In the browser (`Audit SKILL.md ✓`)** — paste any `SKILL.md` in the grid toolbar modal to validate YAML frontmatter, unquoted `: ` / ` #` scalar traps, trigger cues, 500-line context budget, hardcoded secrets, and unsafe shell/prompt-injection patterns locally
@@ -149,7 +149,7 @@ favicon.svg       ← brand icon
 All 229 skills are available as a static JSON endpoint:
 
 ```
-GET https://kishormorol.github.io/SkillsAllYouNeed/skills.json
+GET https://frontsteplabs.github.io/SkillsAllYouNeed/skills.json
 ```
 
 ```json
@@ -199,7 +199,7 @@ Good for: RAG pipelines · fine-tuning datasets · AI assistant tooling · resea
 
 Found a missing skill? Spotted an error? Two ways to help:
 
-1. **[Open an issue](https://github.com/kishormorol/SkillsAllYouNeed/issues/new?template=submit-capability.yml)** using the structured submission form
+1. **[Open an issue](https://github.com/frontsteplabs/SkillsAllYouNeed/issues/new?template=submit-capability.yml)** using the structured submission form
 2. **Fork and PR** — run `npm ci`, add entries to the `SKILLS` array in `data.js`, then run `npm run generate`
 
 Every entry needs: `id`, `name`, `ecosystem`, `category`, `status`, `description`, `trigger`, `howto`, `example`, `source`.
@@ -220,7 +220,7 @@ Thanks to everyone who has helped grow the registry:
 | [@mandrillxx](https://github.com/mandrillxx) | BloxStack Onboarding skill entry for Claude Code (v1.8) |
 | [@janpopovic](https://github.com/janpopovic) | GoVisit travel toolkit entry for Codex (v1.8) |
 
-Want to see your name here? [Open a PR](https://github.com/kishormorol/SkillsAllYouNeed/compare) adding skills or fixing entries.
+Want to see your name here? [Open a PR](https://github.com/frontsteplabs/SkillsAllYouNeed/compare) adding skills or fixing entries.
 
 ---
 

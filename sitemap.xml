@@ -3,16 +3,16 @@
 
   <!-- Main registry page -->
   <url>
-    <loc>https://kishormorol.github.io/SkillsAllYouNeed/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://frontsteplabs.github.io/SkillsAllYouNeed/</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <!-- Static API / corpus download -->
   <url>
-    <loc>https://kishormorol.github.io/SkillsAllYouNeed/skills.json</loc>
-    <lastmod>2026-11-29</lastmod>
+    <loc>https://frontsteplabs.github.io/SkillsAllYouNeed/skills.json</loc>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

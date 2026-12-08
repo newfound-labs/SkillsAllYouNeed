@@ -1,6 +1,6 @@
 {
   "version": "1.8",
-  "generated": "2026-11-29",
+  "generated": "2026-12-08",
   "count": 229,
   "ecosystems": [
     "Claude",
@@ -19,7 +19,7 @@
   ],
   "description": "SkillsAllYouNeed — open registry of AI skills for Claude, Claude Code, ChatGPT, Codex, OpenCode, Cursor, Gemini, Perplexity, Microsoft 365 Copilot, GitHub Copilot, Antigravity, Kiro, and Pi.",
   "license": "CC BY 4.0",
-  "source": "https://kishormorol.github.io/SkillsAllYouNeed/",
+  "source": "https://frontsteplabs.github.io/SkillsAllYouNeed/",
   "skills": [
     {
       "id": "cl-artifacts",
