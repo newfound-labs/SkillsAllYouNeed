@@ -7,7 +7,7 @@ const path = (file) => new URL(file, root);
 const writeJson = process.argv.includes("--write-json");
 const VERSION = "1.8";
 const LICENSE = "CC BY 4.0";
-const SOURCE = "https://frontsteplabs.github.io/SkillsAllYouNeed/";
+const SOURCE = "https://newfound-labs.github.io/SkillsAllYouNeed/";
 const CURRENT_RELEASE_IDS = [
   "cl-knowledge-work-plugins",
   "cc-plugins", "cc-checkpointing", "cc-headless", "cc-sandbox", "cc-statusline",

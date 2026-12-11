@@ -11,8 +11,8 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.22798630
     description: "Concept DOI — always resolves to the latest release."
-repository-code: "https://github.com/frontsteplabs/SkillsAllYouNeed"
-url: "https://frontsteplabs.github.io/SkillsAllYouNeed/"
+repository-code: "https://github.com/newfound-labs/SkillsAllYouNeed"
+url: "https://newfound-labs.github.io/SkillsAllYouNeed/"
 license: CC-BY-4.0
 keywords:
   - ai
