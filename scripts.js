@@ -720,7 +720,7 @@ setTimeout(()=>{
    a static site where each visitor has their own quota.
 ═══════════════════════════════════════════════════════════ */
 (function(){
-  const REPO = "frontsteplabs/SkillsAllYouNeed";
+  const REPO = "newfound-labs/SkillsAllYouNeed";
 
   function fmtStars(n){
     if(n >= 1000) return (n/1000).toFixed(1).replace(/\.0$/,"") + "k";

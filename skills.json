@@ -19,7 +19,7 @@
   ],
   "description": "SkillsAllYouNeed — open registry of AI skills for Claude, Claude Code, ChatGPT, Codex, OpenCode, Cursor, Gemini, Perplexity, Microsoft 365 Copilot, GitHub Copilot, Antigravity, Kiro, and Pi.",
   "license": "CC BY 4.0",
-  "source": "https://frontsteplabs.github.io/SkillsAllYouNeed/",
+  "source": "https://newfound-labs.github.io/SkillsAllYouNeed/",
   "skills": [
     {
       "id": "cl-artifacts",
