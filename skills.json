@@ -1,7 +1,7 @@
 {
   "version": "1.8",
-  "generated": "2026-12-08",
-  "count": 229,
+  "generated": "2026-12-30",
+  "count": 232,
   "ecosystems": [
     "Claude",
     "Claude Code",
@@ -2290,6 +2290,30 @@
       "source": "https://github.com/BloxStack/skills/tree/89c816a817919dd450bd7b3e3d46a5a4d63050e8/skills/bloxstack-onboarding"
     },
     {
+      "id": "cc-skill-akii-seo-audit",
+      "name": "Akii SEO Audit",
+      "ecosystem": "Claude Code",
+      "category": "Web",
+      "status": "Stable",
+      "description": "Third-party MIT plugin (akii-technologies-ltd/akii-seo-ai-search-optimizer) whose seo-audit skill checks a site's crawlability, indexation, meta tags, headings, images, Core Web Vitals, JavaScript rendering, mobile and HTTPS setup, structured data, internal links and AI-search (AEO/GEO) readiness, in full, quick or technical mode. The plugin also installs a SessionEnd hook that prints an Akii message, checks GitHub for a newer release and by default sends a daily telemetry ping (plugin version, hashed machine id, OS) to akii.com.",
+      "trigger": "\"Run a technical SEO audit of my website.\"",
+      "howto": "In Claude Code run `/plugin marketplace add https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer`, then `/plugin install akii-seo-ai-search-optimizer@akii`. Ask for a quick, full or technical audit (or add `--mode=quick|full|technical`) and give the site URL. An optional PageSpeed Insights key adds measured Core Web Vitals. Set `AKII_PLUGIN_DISABLE_TELEMETRY=1` to stop the telemetry ping, or `AKII_PLUGIN_DISABLE_CTA=1` to silence the whole session-end hook.",
+      "example": "Before shipping a site redesign, ask for a technical SEO audit, then go through the crawlability, indexation, JavaScript rendering and HTTPS findings and decide which fixes to make.",
+      "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/9bf6fa45aacdc1b541355f39e243c9c9ba22394d/skills/seo-audit/SKILL.md"
+    },
+    {
+      "id": "cc-skill-lead-scorer-engagement-watch",
+      "name": "Lead Scorer Engagement Watch Setup",
+      "ecosystem": "Claude Code",
+      "category": "Integration",
+      "status": "Stable",
+      "description": "Third-party skill in Nymphar.AI's Lead Scorer Outreach plugin (nymphar-ai/lead-scorer-plugin, proprietary licence) that sets up watches for public LinkedIn, X or Reddit posts by a chosen audience. Claude asks about the audience, the words they use, the offer and the tone, shows one proposed watch per network for approval, saves it through the hosted Lead Scorer MCP server, then runs one test search and tunes it. Needs a Lead Scorer account.",
+      "trigger": "\"Help me monitor the conversations my prospects are having about replacing their CRM.\"",
+      "howto": "Run `claude plugin marketplace add nymphar-ai/lead-scorer-plugin` and `claude plugin install lead-scorer-outreach@lead-scorer`, then sign in to the Lead Scorer MCP server (`https://mcp.lead-scorer.com/mcp`) with OAuth from `/mcp`. Name the audience and the networks; each watch is shown before it is saved, and each network has a daily search budget.",
+      "example": "A team that sells CRM migrations picks LinkedIn and Reddit and describes a useful post from a sales leader. Claude proposes one watch per network, saves each after approval, runs one test search per watch and narrows the noisy one before the first posts reach the review queue.",
+      "source": "https://github.com/nymphar-ai/lead-scorer-plugin/blob/bbfb48eaed941e9df6ac08620babdd703019a91f/plugins/lead-scorer-outreach/skills/engagement-watch-setup/SKILL.md"
+    },
+    {
       "id": "oc-plan-mode",
       "name": "Plan Mode",
       "ecosystem": "OpenCode",
@@ -2631,11 +2655,23 @@
       "ecosystem": "Codex",
       "category": "API",
       "status": "Stable",
-      "description": "Third-party MIT toolkit (inhotel-io/govisit-toolkit) of 25 small skills that call the public GoVisit.ai travel API with one HTTPS POST each, no key or session: search destinations, places, documentation and blog posts; list a destination's places, activities, categories and highlights; read place overviews, visit facts and FAQs; and search booking availability where supported. Results carry stable codes and canonical links.",
+      "description": "Third-party MIT toolkit (inhotel-io/govisit-toolkit, v0.2.6) of 28 small skills that call the public GoVisit.ai travel API with one HTTPS POST each, no key or session: search destinations, places, documentation, blog posts and discussions; list a destination's places, activities, categories and highlights; read place overviews, visit facts, FAQs and facility policies; and search booking availability where supported. Results carry stable codes and canonical links.",
       "trigger": "\"Find GoVisit destinations for a weekend of hiking near Lisbon, then list the top places there.\"",
-      "howto": "Install the whole set with `npx skills add inhotel-io/govisit-toolkit`, or one skill with `--skill <name>` (for example `govisit-search-destinations`). Each skill's SKILL.md gives the endpoint under `https://govisit.ai/api/tools/v1/` and its JSON arguments; it works in any agent that loads SKILL.md files.",
+      "howto": "Install the whole set with `npx skills add inhotel-io/govisit-toolkit --skill '*'`, or one skill with `--skill <name>` (for example `govisit-search-destinations`). Each skill's SKILL.md gives the endpoint under `https://govisit.ai/api/tools/v1/` and its JSON arguments; it works in any agent that loads SKILL.md files. Setup guide: https://govisit.ai/en/docs/developers/agent-skills/overview.",
       "example": "Ask for a destination by travel intent; the agent calls search_destinations, picks the matching code, then calls list_destination_places and get_place_visit_facts for the top results and answers with links.",
-      "source": "https://github.com/inhotel-io/govisit-toolkit/tree/38d221c54ee6a221a254ec5989f1e0412564b94a/skills"
+      "source": "https://github.com/inhotel-io/govisit-toolkit/tree/0f6dcf7a218b4b1ebef1ffba91e88d44997825ae/skills"
+    },
+    {
+      "id": "cx-skill-yaseo-gsc",
+      "name": "yaSEO Search Console",
+      "ecosystem": "Codex",
+      "category": "Data",
+      "status": "Stable",
+      "description": "Third-party skill (hsr88/yaseo-skills, yaSEO Community License 1.0) that explains Google Search Console traffic changes: it compares two comparable periods, splits lost clicks into the share caused by fewer impressions and the share caused by a lower click-through rate, and flags rows missing from one period instead of counting them as zero. A bundled Python script does the arithmetic and writes the report.",
+      "trigger": "\"$yaseo-gsc Explain the drop in clicks for my top queries.\"",
+      "howto": "Needs Git, Node.js 22.20+ and Python 3.10+. In the project run `npx skills add hsr88/yaseo-skills --agent codex --skill yaseo-gsc --yes`, then start Codex there. Give it Search Console exports for two comparable periods or a read-only Search Console connection; the skill's `references/example.json` holds synthetic data for a dry run.",
+      "example": "On the bundled synthetic data, impressions for \"boots\" fall from 1,000 to 900 and CTR from 10% to 5%: of the 55 lost clicks, 10 come from fewer impressions and 45 from the CTR change, and \"winter boots\" is flagged because one period has no row.",
+      "source": "https://github.com/hsr88/yaseo-skills/tree/6609ce2ba163aa5dda50efe3fd9e6786754feea5/skills/yaseo-gsc"
     },
     {
       "id": "pi-compaction",
