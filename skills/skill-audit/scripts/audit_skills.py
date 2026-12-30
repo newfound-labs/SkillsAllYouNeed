@@ -369,6 +369,7 @@ def check_skill(skill_dir: Path):
             )
 
     # 4. Bundled file and markdown link resolution
+    skill_root = skill_dir.resolve()
     checked_refs = set()
     in_fence = False
     for offset, line in enumerate(body.splitlines()):
@@ -396,7 +397,7 @@ def check_skill(skill_dir: Path):
             checked_refs.add(cleaned)
             resolved = (skill_dir / cleaned).resolve()
             try:
-                resolved.relative_to(skill_dir.resolve())
+                resolved.relative_to(skill_root)
             except ValueError:
                 findings.append(
                     finding("error", "path-traversal", f"markdown link '{cleaned}' escapes skill directory", line=line_no)
@@ -419,7 +420,7 @@ def check_skill(skill_dir: Path):
             checked_refs.add(rel)
             target = (skill_dir / rel).resolve()
             try:
-                target.relative_to(skill_dir.resolve())
+                target.relative_to(skill_root)
             except ValueError:
                 findings.append(finding("error", "path-traversal", f"referenced path '{rel}' escapes skill directory", line=line_no))
                 continue
